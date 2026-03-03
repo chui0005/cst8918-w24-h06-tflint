@@ -5,7 +5,8 @@ variable "labelPrefix" {
 }
 
 variable "region" {
-  default = "westus3"
+  default = "canadacentral"
+  type        = string
 }
 
 variable "admin_username" {
