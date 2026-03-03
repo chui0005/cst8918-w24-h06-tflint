@@ -1,4 +1,4 @@
-module github.com/rlmckenney/cst8918-w24-h06-tslint
+module cst8918-w24-h06-tflint/test
 
 go 1.22.0
 
